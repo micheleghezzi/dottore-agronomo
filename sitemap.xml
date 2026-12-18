@@ -2,30 +2,44 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://micheleghezzi.github.io/dottore-agronomo/</loc>
-    <lastmod>2026-05-30</lastmod>
+  </url>
+  <url>
+    <loc>https://micheleghezzi.github.io/dottore-agronomo/en/</loc>
   </url>
   <url>
     <loc>https://micheleghezzi.github.io/dottore-agronomo/profilo.html</loc>
-    <lastmod>2026-05-30</lastmod>
+  </url>
+  <url>
+    <loc>https://micheleghezzi.github.io/dottore-agronomo/en/profile.html</loc>
   </url>
   <url>
     <loc>https://micheleghezzi.github.io/dottore-agronomo/servizi.html</loc>
-    <lastmod>2026-05-30</lastmod>
+  </url>
+  <url>
+    <loc>https://micheleghezzi.github.io/dottore-agronomo/en/services.html</loc>
   </url>
   <url>
     <loc>https://micheleghezzi.github.io/dottore-agronomo/progetti.html</loc>
-    <lastmod>2026-05-30</lastmod>
+  </url>
+  <url>
+    <loc>https://micheleghezzi.github.io/dottore-agronomo/en/projects.html</loc>
   </url>
   <url>
     <loc>https://micheleghezzi.github.io/dottore-agronomo/pubblicazioni.html</loc>
-    <lastmod>2026-05-30</lastmod>
+  </url>
+  <url>
+    <loc>https://micheleghezzi.github.io/dottore-agronomo/en/publications.html</loc>
   </url>
   <url>
     <loc>https://micheleghezzi.github.io/dottore-agronomo/interventi.html</loc>
-    <lastmod>2026-05-30</lastmod>
+  </url>
+  <url>
+    <loc>https://micheleghezzi.github.io/dottore-agronomo/en/talks.html</loc>
   </url>
   <url>
     <loc>https://micheleghezzi.github.io/dottore-agronomo/contatti.html</loc>
-    <lastmod>2026-05-30</lastmod>
+  </url>
+  <url>
+    <loc>https://micheleghezzi.github.io/dottore-agronomo/en/contact.html</loc>
   </url>
 </urlset>
