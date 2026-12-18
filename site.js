@@ -4,7 +4,7 @@ document.querySelectorAll("[data-year]").forEach((node) => {
   node.textContent = new Date().getFullYear();
 });
 
-const english = document.documentElement.lang === "en";
+const language = document.documentElement.lang;
 const header = document.querySelector(".site-header");
 const toggle = document.querySelector(".nav-toggle");
 const nav = document.getElementById("site-nav");
@@ -58,7 +58,7 @@ document.querySelectorAll("[data-project-gallery]").forEach((gallery) => {
     return;
   }
 
-  const formatter = new Intl.NumberFormat(english ? "en-GB" : "it-IT", {
+  const formatter = new Intl.NumberFormat(language, {
     minimumIntegerDigits: 2,
     useGrouping: false,
   });
@@ -70,8 +70,13 @@ document.querySelectorAll("[data-project-gallery]").forEach((gallery) => {
     const number = formatter.format(index);
 
     figure.className = "project-photo";
-    image.src = (english ? "../" : "") + `assets/project-highlights/${slug}/${slug}-${number}.jpg`;
-    image.alt = english ? title + ", photo " + index + " of " + count + "." : `${title}, foto ${index} di ${count}.`;
+    image.src = (language === "it" ? "" : "../") + `assets/project-highlights/${slug}/${slug}-${number}.jpg`;
+    const label = {
+      it: `foto ${index} di ${count}`,
+      en: `photo ${index} of ${count}`,
+      de: `Foto ${index} von ${count}`,
+    };
+    image.alt = `${title}, ${label[language]}.`;
     image.loading = index === 1 ? "eager" : "lazy";
     image.decoding = "async";
     caption.textContent = `${index} / ${count}`;

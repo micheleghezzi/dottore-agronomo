@@ -800,6 +800,18 @@ a[href^="mailto:"] { overflow-wrap: anywhere; max-width: 100%; }
   .languages > * { padding-inline: 8px; }
   .nav-toggle { padding-inline: 10px; font-size: .9rem; }
 }
-@media (max-width: 390px) {
+
+html[lang="de"] :is(h1, h2, h3, p, li, .button, .brand-copy) {
+  hyphens: auto;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 460px) {
   .brand-mark { display: none; }
+  .header-inner { gap: 5px; }
+  .languages > * { padding-inline: 7px; }
+}
+@media (max-width: 350px) {
+  .brand { grid-column: 1 / -1; }
+  .languages { grid-column: 1; grid-row: 2; justify-self: start; }
+  .nav-toggle { grid-column: 3; grid-row: 2; }
 }
